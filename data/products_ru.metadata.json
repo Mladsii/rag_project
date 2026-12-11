@@ -1,0 +1,80 @@
+{
+  "dataset": "https://huggingface.co/datasets/nyuuzyou/wb-products",
+  "archive_url": "https://huggingface.co/datasets/nyuuzyou/wb-products/resolve/main/basket-12.json.zst",
+  "retrieved_at_utc": "2026-11-15T14:24:42.714267+00:00",
+  "product_collection_date": "Не указана в выбранных записях; дата получения файла не равна дате сбора товаров",
+  "download": {
+    "http_status": 206,
+    "range": "bytes=0-3999999",
+    "compressed_bytes": 4000000,
+    "parsed_first_lines": 3000
+  },
+  "selection": {
+    "root_category": "Одежда",
+    "minimum_description_chars_after_strip": 100,
+    "unique_by": [
+      "imt_id",
+      "description.strip()"
+    ],
+    "max_per_category": 3,
+    "rows": 30,
+    "categories": {
+      "Блузки": 3,
+      "Брюки": 3,
+      "Куртки": 1,
+      "Сарафаны": 2,
+      "Платья": 3,
+      "Пиджаки": 2,
+      "Футболки": 3,
+      "Шорты": 3,
+      "Костюмы": 3,
+      "Юбки": 3,
+      "Кофты": 1,
+      "Лонгсливы": 1,
+      "Комбинезоны": 1,
+      "Рубашки": 1
+    },
+    "source_line_indices_zero_based": [
+      9,
+      18,
+      22,
+      24,
+      27,
+      29,
+      55,
+      79,
+      94,
+      110,
+      111,
+      142,
+      165,
+      177,
+      197,
+      202,
+      216,
+      239,
+      242,
+      258,
+      300,
+      301,
+      308,
+      330,
+      339,
+      353,
+      354,
+      376,
+      385,
+      388
+    ]
+  },
+  "license_as_declared_by_publisher": "CC0-1.0",
+  "csv_encoding": "utf-8-sig",
+  "csv_sha256": "6506203bfa7b543405aee0788b73cd9b9fe691cda9390247b97aa8e4478744dd",
+  "notes": [
+    "Цены и остатки отсутствуют в этой выборке.",
+    "source построен из nm_id по шаблону ссылки Wildberries; доступность каждой ссылки не проверялась.",
+    "Названия, характеристики и описания предоставлены авторами карточек и могут содержать ошибки и рекламу.",
+    "Доставка, возврат и общая таблица размеров в эту выборку не входят.",
+    "products_ru.source.json содержит исходные записи выбранных 30 товаров без выдуманных дополнений."
+  ]
+}

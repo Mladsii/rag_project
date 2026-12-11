@@ -1,0 +1,308 @@
+{
+  "model": "text-embedding-3-small",
+  "collection": "catalog03_2abf67eb07509570e259263d",
+  "top_k": 3,
+  "candidates": 10,
+  "dataset": "development set; labels incomplete",
+  "results": [
+    {
+      "case": "T01",
+      "method": "dense",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165725963",
+        "WB_165760457"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T01",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165725963",
+        "WB_165627961",
+        "WB_165755284"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 3
+    },
+    {
+      "case": "T01",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165725963",
+        "WB_165755284",
+        "WB_165627961"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 2
+    },
+    {
+      "case": "T02",
+      "method": "dense",
+      "top_ids": [
+        "WB_165778762",
+        "WB_165690207",
+        "WB_165742214"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T02",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165778762",
+        "WB_165627961",
+        "WB_165742214"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T02",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165778762",
+        "WB_165690207",
+        "WB_165742214"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T03",
+      "method": "dense",
+      "top_ids": [
+        "WB_165742214",
+        "WB_165742218",
+        "WB_165742220"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T03",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165742214",
+        "WB_165778762",
+        "WB_165742218"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T03",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165742214",
+        "WB_165742218",
+        "WB_165778762"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T04",
+      "method": "dense",
+      "top_ids": [
+        "WB_165756549",
+        "WB_165638761",
+        "WB_165648290"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T04",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165756549",
+        "WB_165627961",
+        "WB_165638761"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T04",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165756549",
+        "WB_165638761",
+        "WB_165628500"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T05",
+      "method": "dense",
+      "top_ids": [
+        "WB_165690207",
+        "WB_165793213",
+        "WB_165794616"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T05",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165690207",
+        "WB_165778762",
+        "WB_165627961"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T05",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165690207",
+        "WB_165778762",
+        "WB_165742220"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T06",
+      "method": "dense",
+      "top_ids": [
+        "WB_165683763",
+        "WB_165796314",
+        "WB_165607521"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T06",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165683763",
+        "WB_165607521",
+        "WB_165717823"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T06",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165683763",
+        "WB_165607521",
+        "WB_165796314"
+      ],
+      "known_positive_hit": true,
+      "position_in_candidates": 1
+    },
+    {
+      "case": "T07",
+      "method": "dense",
+      "top_ids": [
+        "WB_165725963",
+        "WB_165755284",
+        "WB_165607521"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T07",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165756549",
+        "WB_165725963"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T07",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165725963",
+        "WB_165760457"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T08",
+      "method": "dense",
+      "top_ids": [
+        "WB_165725963",
+        "WB_165755284",
+        "WB_165607521"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T08",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165760457",
+        "WB_165755284",
+        "WB_165708105"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T08",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165725963",
+        "WB_165760457"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T09",
+      "method": "dense",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165725963",
+        "WB_165760457"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T09",
+      "method": "bm25",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165759499",
+        "WB_165725963"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    },
+    {
+      "case": "T09",
+      "method": "hybrid",
+      "top_ids": [
+        "WB_165755284",
+        "WB_165725963",
+        "WB_165760457"
+      ],
+      "known_positive_hit": null,
+      "position_in_candidates": null
+    }
+  ],
+  "run_date": "2026-12-11",
+  "run_type": "real OpenAI embeddings and persisted cache; no LLM generation"
+}

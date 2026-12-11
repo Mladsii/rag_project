@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+.jupyter/
+.ipython/
+*.log
+.idea/
+.cache/
+.venv-course/
+.course_cache/
+.pytest_cache/
